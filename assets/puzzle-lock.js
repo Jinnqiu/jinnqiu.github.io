@@ -86,13 +86,15 @@
     const page = envelope.page;
     // These labels are owner-approved public navigation, not private draft data.
     // Keep numeric page identity and authenticated encryption metadata unchanged.
-    const label = page === 3 ? 'Page A-Difference' : page === 4 ? 'Page B-Parity' : page === 5 ? 'Page C-Pigeonhole Principle' : `Page ${page}`;
     const pages = [{ number: 1, label: 'Page 1', file: 'puzzles.html' },
       { number: 2, label: 'Page 2', file: 'puzzles-2.html' },
       { number: 3, label: 'Page A-Difference', file: 'puzzles-3.html' },
       { number: 4, label: 'Page B-Parity', file: 'puzzles-4.html' },
-      { number: 5, label: 'Page C-Pigeonhole Principle', file: 'puzzles-5.html' }];
-    if (!pages.some(item => item.number === page)) {
+      { number: 5, label: 'Page C-Pigeonhole Principle', file: 'puzzles-5.html' },
+      { number: 6, label: 'Page D-Extremal and Mean Value Principles', file: 'puzzles-6.html' }];
+    const current = pages.find(item => item.number === page);
+    const label = current ? current.label : `Page ${page}`;
+    if (!current) {
       pages.push({ number: page, label, file: `puzzles-${page}.html` });
     }
     const navigation = pages.map(item => item.number === page
@@ -132,7 +134,7 @@
   <main id="main-content" class="page-shell content" tabindex="-1">
     <header class="page-heading compact-heading">
       <p class="eyebrow">PUZZLES FOR KIDS · ${label}</p>
-      <h1>${page === 3 || page === 4 || page === 5 ? label : 'A little more to explore'}</h1>
+      <h1>${current && page >= 3 ? label : 'A little more to explore'}</h1>
       <p class="page-subtitle">Enter the password to open this collection of 15 puzzles.</p>
     </header>
     <section class="puzzle-lock-panel" aria-labelledby="puzzle-lock-heading">
