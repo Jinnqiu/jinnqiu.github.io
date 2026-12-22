@@ -91,7 +91,8 @@
       { number: 3, label: 'Page A-Difference', file: 'puzzles-3.html' },
       { number: 4, label: 'Page B-Parity', file: 'puzzles-4.html' },
       { number: 5, label: 'Page C-Pigeonhole Principle', file: 'puzzles-5.html' },
-      { number: 6, label: 'Page D-Extremal and Mean Value Principles', file: 'puzzles-6.html' }];
+      { number: 6, label: 'Page D-Extremal and Mean Value Principles', file: 'puzzles-6.html' },
+      { number: 7, label: 'Page E-Inequalities', file: 'puzzles-7.html' }];
     const current = pages.find(item => item.number === page);
     const label = current ? current.label : `Page ${page}`;
     if (!current) {
