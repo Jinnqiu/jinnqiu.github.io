@@ -407,7 +407,10 @@ body[data-page='puzzles-locked'] .site-nav a[aria-current='location'] { color: v
 .puzzle-lock-tool { margin: 2rem 0; max-width: 620px; }
 .puzzle-lock-tool input[type='file'] { font-size: 14px; }
 .puzzle-lock-tool input[type='file']::file-selector-button { font: inherit; margin-right: 8px; padding: 5px; }
-@media (max-width: 380px) { .puzzle-lock-panel { padding: 18px; } }
+@media (max-width: 380px) {
+  body[data-page='puzzles-locked'] h1 { font-size: 2.2rem; text-wrap: balance; }
+  .puzzle-lock-panel { padding: 18px; }
+}
 @media (max-width: 1000px) {
   .puzzle-grid { grid-template-columns: minmax(0, 1fr); }
   .puzzle-card { padding: 28px; }
