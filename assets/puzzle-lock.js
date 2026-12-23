@@ -93,7 +93,8 @@
       { number: 5, label: 'Page C-Pigeonhole Principle', file: 'puzzles-5.html' },
       { number: 6, label: 'Page D-Extremal and Mean Value Principles', file: 'puzzles-6.html' },
       { number: 7, label: 'Page E-Inequalities', file: 'puzzles-7.html' },
-      { number: 8, label: 'Page F-Many-to-One Correspondences', file: 'puzzles-8.html' }];
+      { number: 8, label: 'Page F-Many-to-One Correspondences', file: 'puzzles-8.html' },
+      { number: 9, label: 'Page G-Arithmetical Problems', file: 'puzzles-9.html' }];
     const current = pages.find(item => item.number === page);
     const label = current ? current.label : `Page ${page}`;
     if (!current) {
