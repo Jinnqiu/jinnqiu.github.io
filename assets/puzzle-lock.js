@@ -95,7 +95,8 @@
       { number: 7, label: 'Page E-Inequalities', file: 'puzzles-7.html' },
       { number: 8, label: 'Page F-Many-to-One Correspondences', file: 'puzzles-8.html' },
       { number: 9, label: 'Page G-Arithmetical Problems', file: 'puzzles-9.html' },
-      { number: 10, label: 'Page H-Divisibility', file: 'puzzles-10.html' }];
+      { number: 10, label: 'Page H-Divisibility', file: 'puzzles-10.html' },
+      { number: 11, label: 'Page I-Digital', file: 'puzzles-11.html' }];
     const current = pages.find(item => item.number === page);
     const label = current ? current.label : `Page ${page}`;
     if (!current) {
